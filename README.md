@@ -1,5 +1,17 @@
 # homebrew-tap
 
+## commits.sh for Mac
+
+A free menu bar app. See when your Claude and Codex limits reset, plus token use and estimated cost. Apple silicon, macOS 14 or later.
+
+```bash
+brew install --cask maxmoneycash/tap/commits-sh
+```
+
+The app updates itself. It is signed and notarized by Apple.
+
+## Turbo Tokens
+
 Install [Turbo Tokens](https://github.com/commits-sh/turbotokens) on macOS or Linux. The CLI reads coding-agent logs locally and reports token counts and estimated cost.
 
 ```bash
